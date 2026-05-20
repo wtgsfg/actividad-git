@@ -1,3 +1,3 @@
 # Proyecto Git
 
-# Proyecto Git Avanzado
+# Proyecto Git Profesional Avanzado
