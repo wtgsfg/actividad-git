@@ -1,3 +1,3 @@
 # Proyecto Git
 
-Actividad evaluativa de Git y GitHub.
+# Proyecto Git Avanzado
